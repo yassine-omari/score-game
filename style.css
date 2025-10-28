@@ -1,0 +1,43 @@
+body {
+    display: flex;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+    align-items: center;
+    height: 70vh;
+    background-color: rgb(0, 151, 106);
+    color: white;
+}
+.welcomescreen {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.playersinput {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.winningscreen, .gamescreen {
+    display: none;
+}
+.playersdiv {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 10px;
+}
+.namespan {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 1.7em;
+}
+.scorespan {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3em;
+}
+
